@@ -1,8 +1,6 @@
 'use client'
 
 import { WhatsAppLink } from '@/components/whatsapp-link'
-import { Button } from '@/components/ui/button'
-import { ArrowRight } from 'lucide-react'
 import Image from 'next/image'
 
 export function HeroSection() {
@@ -21,24 +19,13 @@ export function HeroSection() {
               </p>
             </div>
 
-            <div className="flex flex-col gap-4 sm:flex-row sm:items-center fade-up-delay-1">
+            <div className="fade-up-delay-1">
               <WhatsAppLink
                 message="Hi, I would like to begin with a private conversation."
                 className="h-14 px-7 text-base font-semibold"
               >
                 Begin on WhatsApp
               </WhatsAppLink>
-              <Button
-                variant="outline"
-                className="h-14 px-7 text-base font-semibold"
-                onClick={() => {
-                  const element = document.getElementById('pain-recognition')
-                  element?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-                }}
-              >
-                Learn more
-                <ArrowRight className="size-4" />
-              </Button>
             </div>
 
             <div className="text-sm text-foreground/60 fade-up-delay-2">

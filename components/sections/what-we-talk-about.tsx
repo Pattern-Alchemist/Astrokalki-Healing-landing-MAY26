@@ -52,18 +52,23 @@ export function WhatWeTalkAboutSection() {
 
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 fade-up-delay-1">
             {categories.map((category) => (
-              <WhatsAppLink
+              <div
                 key={category.title}
-                message={category.message}
-                className="group rounded-[1.8rem] border border-border/60 bg-card/40 p-6 text-left transition-all duration-300 hover:border-accent/40 hover:shadow-[0_20px_50px_-25px_rgba(44,24,8,0.25)]"
+                className="group rounded-[1.8rem] border border-border/60 bg-card/40 p-6 text-left transition-all duration-300 hover:border-accent/40 hover:shadow-[0_20px_50px_-25px_rgba(44,24,8,0.25)] cursor-pointer"
               >
                 <h3 className="text-lg font-semibold leading-tight text-foreground group-hover:text-accent transition-colors mb-2">
                   {category.title}
                 </h3>
-                <p className="text-sm leading-6 text-foreground/70">
+                <p className="text-sm leading-6 text-foreground/70 mb-4">
                   {category.description}
                 </p>
-              </WhatsAppLink>
+                <WhatsAppLink
+                  message={category.message}
+                  className="text-xs font-semibold text-accent hover:text-primary transition-colors"
+                >
+                  Start conversation
+                </WhatsAppLink>
+              </div>
             ))}
           </div>
 

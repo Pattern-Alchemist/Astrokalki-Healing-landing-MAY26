@@ -4,7 +4,6 @@ import { HowIHelpSection } from '@/components/sections/how-i-help'
 import { WhatWeTalkAboutSection } from '@/components/sections/what-we-talk-about'
 import { FAQSection } from '@/components/sections/faq'
 import { FinalCTASection } from '@/components/sections/final-cta'
-import { InquiryFormSection } from '@/components/sections/inquiry-form'
 import { StickyCTABar } from '@/components/sections/sticky-cta-bar'
 
 export default function Home() {
@@ -16,7 +15,6 @@ export default function Home() {
       <WhatWeTalkAboutSection />
       <FAQSection />
       <FinalCTASection />
-      <InquiryFormSection />
       <StickyCTABar />
     </main>
   )
