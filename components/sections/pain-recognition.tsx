@@ -23,8 +23,7 @@ export function PainRecognitionSection() {
                 Seen clearly, without being flattened into a checklist.
               </h2>
               <p className="max-w-xl text-base leading-7 text-foreground/72 sm:text-lg sm:leading-8">
-                The page should recognize emotional weight quickly, then move the visitor toward a calmer action.
-                That means less repetition, fewer generic cards, and a more composed layout.
+                These are the burdens people often arrive carrying. You are not alone in this.
               </p>
               <WhatsAppLink
                 message="Hi, I feel emotionally stuck and would like guidance."

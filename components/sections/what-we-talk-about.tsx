@@ -1,7 +1,7 @@
 'use client'
 
 import { WhatsAppLink } from '@/components/whatsapp-link'
-import { MessageCircleMore, ArrowRight, Sparkles } from 'lucide-react'
+import { ArrowRight, Sparkles } from 'lucide-react'
 
 const categories = [
   {
@@ -52,21 +52,7 @@ export function WhatWeTalkAboutSection() {
               </p>
             </div>
 
-            <div className="surface-strong rounded-[1.8rem] p-6">
-              <div className="flex items-center gap-3">
-                <MessageCircleMore className="size-5 text-primary" />
-                <p className="text-xs font-semibold uppercase tracking-[0.24em] text-muted-foreground">
-                  Best first message
-                </p>
-              </div>
-              <p className="mt-5 display-serif text-2xl leading-tight text-foreground">
-                Send the opening line that already feels true. The rest can be shaped together.
-              </p>
-              <div className="mt-5 flex items-center gap-3 rounded-2xl border border-border/70 bg-background/80 px-4 py-4 text-sm text-foreground/70">
-                <Sparkles className="size-4 text-secondary" />
-                No need to explain everything perfectly.
-              </div>
-            </div>
+
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2">

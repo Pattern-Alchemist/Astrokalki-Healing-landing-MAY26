@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { ChevronDown, MessageCircleQuestion, ShieldCheck } from 'lucide-react'
+import { ChevronDown } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
 const faqs = [
@@ -81,8 +81,8 @@ export function FAQSection() {
   return (
     <section className="px-4 py-20 sm:py-32">
       <div className="section-shell">
-        <div className="grid gap-8 lg:grid-cols-[0.85fr_1.15fr]">
-          <div className="space-y-6">
+        <div className="grid gap-8 lg:gap-12">
+          <div className="space-y-6 max-w-2xl">
             <div className="space-y-3">
               <span className="eyebrow">FAQ</span>
               <h2 className="display-serif max-w-xl text-4xl font-semibold leading-[0.95] text-foreground sm:text-5xl lg:text-6xl">
@@ -93,24 +93,10 @@ export function FAQSection() {
               </p>
             </div>
 
-            <div className="surface-strong rounded-[1.8rem] p-6">
-              <div className="flex items-center gap-3">
-                <MessageCircleQuestion className="size-5 text-primary" />
-                <p className="text-xs font-semibold uppercase tracking-[0.24em] text-muted-foreground">
-                  What this section does
-                </p>
-              </div>
-              <p className="mt-4 text-sm leading-7 text-foreground/68 sm:text-base">
-                It removes friction by answering the questions a careful visitor will ask before starting a private conversation.
-              </p>
-              <div className="mt-5 flex items-center gap-3 rounded-2xl border border-border/70 bg-background/80 px-4 py-4 text-sm text-foreground/72">
-                <ShieldCheck className="size-4 text-secondary" />
-                Clear answers build trust faster than long claims.
-              </div>
-            </div>
+
           </div>
 
-          <div className="overflow-hidden rounded-[1.9rem] border border-border/70 bg-card shadow-[0_24px_60px_-40px_rgba(44,24,8,0.28)]">
+          <div className="overflow-hidden rounded-[1.9rem] border border-border/70 bg-card shadow-[0_24px_60px_-40px_rgba(44,24,8,0.28)] max-w-4xl">
             {faqs.map((faq, idx) => (
               <FAQItem
                 key={idx}

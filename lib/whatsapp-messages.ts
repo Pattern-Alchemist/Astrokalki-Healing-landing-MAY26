@@ -7,7 +7,7 @@
  * Example: 447700900000 for +44 770 0900000
  */
 
-export const WHATSAPP_PHONE = process.env.NEXT_PUBLIC_WHATSAPP_PHONE || '447700900000';
+export const WHATSAPP_PHONE = process.env.NEXT_PUBLIC_WHATSAPP_PHONE || '918920862931';
 
 // Hero section
 export const HERO_PRIMARY = 'Hi, I came across your website. I would like to talk about what I\'m going through.';

@@ -1,3 +1,4 @@
+// Process steps for guidance conversation
 const steps = [
   {
     number: '01',
@@ -37,23 +38,7 @@ export function HowIHelpSection() {
               </p>
             </div>
 
-            <div className="surface-strong rounded-[1.8rem] p-6">
-              <p className="text-xs font-semibold uppercase tracking-[0.24em] text-muted-foreground">
-                What the user gets
-              </p>
-              <div className="mt-5 space-y-3">
-                {[
-                  'A clear first message path',
-                  'A response that feels personally read',
-                  'A conversation anchored in practical direction',
-                ].map((item) => (
-                  <div key={item} className="flex items-center gap-3 rounded-2xl bg-background/75 px-4 py-3 text-sm text-foreground/75">
-                    <span className="h-2.5 w-2.5 rounded-full bg-secondary" />
-                    {item}
-                  </div>
-                ))}
-              </div>
-            </div>
+
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2">
