@@ -22,7 +22,7 @@ export function FinalCTASection() {
                   One message is enough to begin.
                 </h2>
                 <p className="max-w-xl text-base leading-7 text-primary-foreground/74 sm:text-lg sm:leading-8">
-                  You do not need the perfect wording. The page should make the first step feel calm, private, and obvious.
+                  You do not need perfect wording. A sentence is enough. Send it whenever you are ready.
                 </p>
               </div>
 

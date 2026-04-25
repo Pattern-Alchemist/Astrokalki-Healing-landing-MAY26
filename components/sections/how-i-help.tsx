@@ -55,9 +55,6 @@ export function HowIHelpSection() {
                     <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-sm font-semibold text-primary">
                       {step.number}
                     </span>
-                    <span className="text-xs font-semibold uppercase tracking-[0.22em] text-muted-foreground">
-                      Step {index + 1}
-                    </span>
                   </div>
                   <div className="space-y-3">
                     <h3 className="display-serif text-2xl font-semibold leading-tight text-foreground">

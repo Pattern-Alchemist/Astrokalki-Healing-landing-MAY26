@@ -9,7 +9,7 @@ export function WhoIsThisForSection() {
               This space is for visitors who want clarity, not spectacle.
             </h2>
             <p className="max-w-2xl text-base leading-7 text-foreground/72 sm:text-lg sm:leading-8">
-              The page should tell people quickly whether the experience matches their need and their temperament.
+              Clarity matters before committing. Here is what to expect.
             </p>
           </div>
 

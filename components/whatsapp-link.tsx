@@ -10,7 +10,7 @@ interface WhatsAppLinkProps extends ButtonProps {
 }
 
 export function WhatsAppLink({
-  phoneNumber = process.env.NEXT_PUBLIC_WHATSAPP_PHONE || '447700900000',
+  phoneNumber = process.env.NEXT_PUBLIC_WHATSAPP_PHONE || '918920862931',
   message = 'Hi, I would like to connect.',
   children,
   className,

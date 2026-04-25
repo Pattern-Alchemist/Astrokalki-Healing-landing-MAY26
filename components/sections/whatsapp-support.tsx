@@ -68,10 +68,7 @@ export function WhatsAppSupportSection() {
                     message={msg.message}
                     className="group surface rounded-[1.4rem] border border-border/70 p-4 text-left transition-all duration-300 hover:-translate-y-1 hover:border-primary/30"
                   >
-                    <p className="text-sm font-semibold uppercase tracking-[0.22em] text-muted-foreground">
-                      Suggested opening
-                    </p>
-                    <p className="mt-3 text-base leading-6 text-foreground/80 group-hover:text-foreground">
+                    <p className="text-base leading-6 text-foreground/80 group-hover:text-foreground">
                       {msg.text}
                     </p>
                   </WhatsAppLink>

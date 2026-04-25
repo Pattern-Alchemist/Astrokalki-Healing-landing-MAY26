@@ -21,7 +21,7 @@ export function StoryTrustSection() {
                 The guidance is grounded because the story behind it is grounded.
               </h2>
               <p className="max-w-xl text-base leading-7 text-foreground/72 sm:text-lg sm:leading-8">
-                AstroKalki is intentionally personal. The experience should feel composed, private, and human from the first screen to the first message.
+                Every part of AstroKalki is built from one idea: a conversation should feel like a human exchange, not a transaction.
               </p>
             </div>
 
@@ -70,10 +70,10 @@ export function StoryTrustSection() {
                 <div className="flex items-center justify-between">
                   <div className="space-y-1">
                     <p className="text-xs font-semibold uppercase tracking-[0.24em] text-muted-foreground">
-                      In practice
+                      Design principle
                     </p>
                     <p className="text-sm text-foreground/70">
-                      The page should feel like a quiet room, not a funnel.
+                      Reduce anxiety first. Everything else follows.
                     </p>
                   </div>
                   <div className="rounded-full border border-border/70 bg-background/80 px-3 py-2 text-xs font-medium text-foreground/65">

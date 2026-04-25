@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Textarea } from '@/components/ui/textarea'
 import { WhatsAppLink } from '@/components/whatsapp-link'
-import { CheckCircle2, CircleHelp, ShieldCheck } from 'lucide-react'
+import { CheckCircle2, ShieldCheck } from 'lucide-react'
 
 export function InquiryFormSection() {
   const [formData, setFormData] = useState({
@@ -44,7 +44,7 @@ export function InquiryFormSection() {
               Your message is in.
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-base leading-7 text-foreground/72 sm:text-lg sm:leading-8">
-              The form has been received. The next reply should feel direct and personal.
+              The message is received. You will hear back in 24 hours or less, one-to-one.
             </p>
 
             <div className="mt-8 grid gap-3 sm:grid-cols-3">
@@ -93,25 +93,7 @@ export function InquiryFormSection() {
               </p>
             </div>
 
-            <div className="surface-strong rounded-[1.8rem] p-6">
-              <div className="flex items-center gap-3">
-                <CircleHelp className="size-5 text-primary" />
-                <p className="text-xs font-semibold uppercase tracking-[0.24em] text-muted-foreground">
-                  How to write it
-                </p>
-              </div>
-              <div className="mt-5 space-y-3">
-                {[
-                  'Name and contact are enough to begin',
-                  'The topic can be short and incomplete',
-                  'I will respond in the chosen contact method',
-                ].map((item) => (
-                  <div key={item} className="rounded-2xl border border-border/70 bg-background/80 px-4 py-3 text-sm text-foreground/74">
-                    {item}
-                  </div>
-                ))}
-              </div>
-            </div>
+
           </div>
 
           <form onSubmit={handleSubmit} className="surface-strong space-y-5 rounded-[2rem] border border-border/70 p-6 sm:p-8">
