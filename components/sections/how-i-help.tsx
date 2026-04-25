@@ -1,69 +1,51 @@
-// Process steps for guidance conversation
 const steps = [
   {
     number: '01',
     title: 'Begin simply',
-    description: 'Open WhatsApp and send the first line that feels true. No polished explanation is required.',
+    description: 'Send the first line that feels true. No perfect explanation is required.',
   },
   {
     number: '02',
-    title: 'The context gets shaped',
-    description: 'The conversation is held gently, so the core issue becomes visible without pressure or performance.',
+    title: 'The issue becomes clear',
+    description: 'In conversation, the core pattern emerges naturally, without pressure.',
   },
   {
     number: '03',
-    title: 'Patterns become legible',
-    description: 'We look at what keeps repeating, what the signal is, and what actually needs your attention.',
-  },
-  {
-    number: '04',
     title: 'You leave with direction',
-    description: 'The point is not just comfort. It is a next step that feels clean, usable, and real.',
+    description: 'The outcome is a next step that feels clean, usable, and real to you.',
   },
 ]
 
 export function HowIHelpSection() {
   return (
-    <section className="px-4 py-20 sm:py-32">
+    <section className="px-4 py-16 sm:py-24 lg:px-8">
       <div className="section-shell">
-        <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
-          <div className="space-y-6">
-            <div className="space-y-3 fade-up">
-              <span className="eyebrow">How it works</span>
-              <h2 className="display-serif max-w-xl text-4xl font-semibold leading-[0.95] text-foreground sm:text-5xl lg:text-6xl">
-                A small sequence, designed to feel calm from the first step.
-              </h2>
-              <p className="max-w-lg text-base leading-7 text-foreground/72 sm:text-lg sm:leading-8">
-                The process is intentionally short. You should not have to decode a complicated workflow just to ask for help.
-              </p>
-            </div>
-
-
+        <div className="max-w-4xl space-y-12 fade-up">
+          <div className="text-center space-y-4">
+            <h2 className="display-serif max-w-2xl mx-auto text-4xl font-semibold leading-[0.95] sm:text-5xl lg:text-6xl">
+              How this works.
+            </h2>
+            <p className="max-w-xl mx-auto text-base leading-7 text-foreground/72 sm:text-lg sm:leading-8">
+              A simple conversation that unfolds naturally.
+            </p>
           </div>
 
-          <div className="grid gap-4 sm:grid-cols-2">
-            {steps.map((step, index) => (
+          <div className="grid gap-6 sm:grid-cols-3 fade-up-delay-1">
+            {steps.map((step) => (
               <div
                 key={step.number}
-                className="surface group relative overflow-hidden rounded-[1.8rem] border border-border/70 p-6 transition-transform duration-300 hover:-translate-y-1"
+                className="relative rounded-[2rem] border border-border/60 bg-card/40 p-7 space-y-4 hover:border-accent/30 transition-colors duration-300"
               >
-                <div className="absolute right-4 top-4 text-6xl font-serif font-semibold text-primary/8">
+                <div className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-accent/15 text-sm font-semibold text-accent">
                   {step.number}
                 </div>
-                <div className="relative space-y-5">
-                  <div className="flex items-center justify-between">
-                    <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-sm font-semibold text-primary">
-                      {step.number}
-                    </span>
-                  </div>
-                  <div className="space-y-3">
-                    <h3 className="display-serif text-2xl font-semibold leading-tight text-foreground">
-                      {step.title}
-                    </h3>
-                    <p className="text-sm leading-7 text-foreground/68 sm:text-base">
-                      {step.description}
-                    </p>
-                  </div>
+                <div className="space-y-3">
+                  <h3 className="text-lg font-semibold leading-tight text-foreground">
+                    {step.title}
+                  </h3>
+                  <p className="text-sm leading-6 text-foreground/70">
+                    {step.description}
+                  </p>
                 </div>
               </div>
             ))}

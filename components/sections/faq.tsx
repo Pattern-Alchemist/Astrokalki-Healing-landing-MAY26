@@ -79,24 +79,19 @@ export function FAQSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0)
 
   return (
-    <section className="px-4 py-20 sm:py-32">
+    <section className="px-4 py-16 sm:py-24 lg:px-8">
       <div className="section-shell">
-        <div className="grid gap-8 lg:gap-12">
-          <div className="space-y-6 max-w-2xl">
-            <div className="space-y-3">
-              <span className="eyebrow">FAQ</span>
-              <h2 className="display-serif max-w-xl text-4xl font-semibold leading-[0.95] text-foreground sm:text-5xl lg:text-6xl">
-                Common questions, answered plainly.
-              </h2>
-              <p className="max-w-lg text-base leading-7 text-foreground/72 sm:text-lg sm:leading-8">
-                These questions remove uncertainty before the first message. If the fit feels right, the next step stays simple.
-              </p>
-            </div>
-
-
+        <div className="max-w-3xl space-y-12 fade-up">
+          <div className="text-center space-y-4">
+            <h2 className="display-serif max-w-2xl mx-auto text-4xl font-semibold leading-[0.95] sm:text-5xl lg:text-6xl">
+              Questions answered.
+            </h2>
+            <p className="max-w-xl mx-auto text-base leading-7 text-foreground/72 sm:text-lg sm:leading-8">
+              These clarifications remove hesitation before you reach out.
+            </p>
           </div>
 
-          <div className="overflow-hidden rounded-[1.9rem] border border-border/70 bg-card shadow-[0_24px_60px_-40px_rgba(44,24,8,0.28)] max-w-4xl">
+          <div className="overflow-hidden rounded-[2rem] border border-border/50 bg-card/30 fade-up-delay-1">
             {faqs.map((faq, idx) => (
               <FAQItem
                 key={idx}

@@ -34,43 +34,29 @@ export function InquiryFormSection() {
 
   if (isSubmitted) {
     return (
-      <section id="inquiry-form" className="px-4 py-20 sm:py-32">
+      <section id="inquiry-form" className="px-4 py-16 sm:py-24">
         <div className="section-shell">
-          <div className="mx-auto max-w-3xl rounded-[2rem] border border-border/70 bg-[linear-gradient(180deg,rgba(255,251,246,0.98),rgba(243,235,226,0.98))] p-8 text-center shadow-[0_25px_80px_-45px_rgba(44,24,8,0.35)] sm:p-10">
-            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 text-primary">
-              <CheckCircle2 className="size-8" />
+          <div className="mx-auto max-w-2xl rounded-[2rem] border border-border/50 bg-card/50 p-8 text-center sm:p-10 fade-up">
+            <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-accent/15">
+              <CheckCircle2 className="size-7 text-accent" />
             </div>
             <h2 className="mt-6 display-serif text-3xl font-semibold text-foreground sm:text-4xl">
-              Your message is in.
+              Message received.
             </h2>
-            <p className="mx-auto mt-4 max-w-xl text-base leading-7 text-foreground/72 sm:text-lg sm:leading-8">
-              The message is received. You will hear back in 24 hours or less, one-to-one.
+            <p className="mx-auto mt-4 max-w-xl text-base leading-7 text-foreground/70 sm:text-lg">
+              You will hear back within 24 hours, one-to-one.
             </p>
 
-            <div className="mt-8 grid gap-3 sm:grid-cols-3">
-              {[
-                { label: 'Name', value: formData.name || 'Shared' },
-                { label: 'Contact', value: formData.contactMethod === 'email' ? 'Email' : 'WhatsApp' },
-                { label: 'Topic', value: formData.topic ? 'Provided' : 'Shared' },
-              ].map((item) => (
-                <div key={item.label} className="rounded-[1.3rem] border border-border/70 bg-background/80 px-4 py-4 text-left">
-                  <p className="text-xs font-semibold uppercase tracking-[0.22em] text-muted-foreground">{item.label}</p>
-                  <p className="mt-2 text-sm font-medium text-foreground">{item.value}</p>
-                </div>
-              ))}
-            </div>
-
-            <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <div className="mt-8 flex flex-col items-center gap-3">
+              <p className="text-sm text-foreground/60">
+                Prefer to continue over WhatsApp?
+              </p>
               <WhatsAppLink
-                message={`Hi, I just sent an inquiry form and would like to continue.`}
-                className="h-12 px-6 text-base font-semibold"
+                message={`Hi, I just sent an inquiry and would like to continue the conversation.`}
+                className="h-12 px-6 text-sm font-semibold"
               >
                 Continue on WhatsApp
               </WhatsAppLink>
-              <div className="flex items-center gap-2 text-sm text-foreground/60">
-                <ShieldCheck className="size-4 text-primary" />
-                Private response flow
-              </div>
             </div>
           </div>
         </div>
@@ -79,24 +65,19 @@ export function InquiryFormSection() {
   }
 
   return (
-    <section id="inquiry-form" className="px-4 py-20 sm:py-32">
+    <section id="inquiry-form" className="px-4 py-16 sm:py-24 lg:px-8">
       <div className="section-shell">
-        <div className="grid gap-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
-          <div className="space-y-6">
-            <div className="space-y-3">
-              <span className="eyebrow">Prefer to write first?</span>
-              <h2 className="display-serif max-w-xl text-4xl font-semibold leading-[0.95] text-foreground sm:text-5xl lg:text-6xl">
-                Send a note if that feels easier than WhatsApp.
-              </h2>
-              <p className="max-w-lg text-base leading-7 text-foreground/72 sm:text-lg sm:leading-8">
-                The form is intentionally light. It collects the minimum needed to keep the response personal and useful.
-              </p>
-            </div>
-
-
+        <div className="max-w-2xl mx-auto space-y-8 fade-up">
+          <div className="text-center space-y-4">
+            <h2 className="display-serif text-4xl font-semibold leading-[0.95] sm:text-5xl lg:text-6xl">
+              Write if that feels easier.
+            </h2>
+            <p className="text-base leading-7 text-foreground/70 sm:text-lg">
+              A brief note is all that\'s needed.
+            </p>
           </div>
 
-          <form onSubmit={handleSubmit} className="surface-strong space-y-5 rounded-[2rem] border border-border/70 p-6 sm:p-8">
+          <form onSubmit={handleSubmit} className="space-y-5 rounded-[2rem] border border-border/50 bg-card/40 p-7 sm:p-8">
             <div className="space-y-2">
               <label className="block text-sm font-medium text-foreground">Name</label>
               <Input
@@ -157,9 +138,9 @@ export function InquiryFormSection() {
               Send your message
             </Button>
 
-            <p className="flex items-center justify-center gap-2 pt-2 text-center text-xs text-foreground/55">
-              <ShieldCheck className="size-3.5 text-primary" />
-              Your information stays private and is used only to reply.
+            <p className="flex items-center justify-center gap-2 pt-2 text-center text-xs text-foreground/50">
+              <ShieldCheck className="size-3.5 text-accent" />
+              Private. Used only to reply.
             </p>
           </form>
         </div>

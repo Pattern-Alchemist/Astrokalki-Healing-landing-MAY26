@@ -38,72 +38,46 @@ const categories = [
 
 export function WhatWeTalkAboutSection() {
   return (
-    <section className="px-4 py-20 sm:py-32">
+    <section className="px-4 py-16 sm:py-24 lg:px-8">
       <div className="section-shell">
-        <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
-          <div className="space-y-6">
-            <div className="space-y-3 fade-up">
-              <span className="eyebrow">What we talk about</span>
-              <h2 className="display-serif max-w-xl text-4xl font-semibold leading-[0.95] text-foreground sm:text-5xl lg:text-6xl">
-                Start from the problem, not from a menu.
-              </h2>
-              <p className="max-w-lg text-base leading-7 text-foreground/72 sm:text-lg sm:leading-8">
-                These are the most common openings. Pick the one that feels closest, and the conversation begins with less friction.
-              </p>
-            </div>
-
-
+        <div className="max-w-4xl space-y-12 fade-up">
+          <div className="text-center space-y-4">
+            <h2 className="display-serif max-w-2xl mx-auto text-4xl font-semibold leading-[0.95] sm:text-5xl lg:text-6xl">
+              Common openings.
+            </h2>
+            <p className="max-w-xl mx-auto text-base leading-7 text-foreground/72 sm:text-lg sm:leading-8">
+              Pick what feels closest. The conversation grows from there.
+            </p>
           </div>
 
-          <div className="grid gap-4 sm:grid-cols-2">
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 fade-up-delay-1">
             {categories.map((category) => (
               <WhatsAppLink
                 key={category.title}
                 message={category.message}
-                className="group relative overflow-hidden rounded-[1.8rem] border border-border/70 bg-[linear-gradient(180deg,rgba(255,255,255,0.9),rgba(245,239,231,0.88))] p-6 text-left transition-all duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-[0_20px_60px_-40px_rgba(44,24,8,0.35)]"
+                className="group rounded-[1.8rem] border border-border/60 bg-card/40 p-6 text-left transition-all duration-300 hover:border-accent/40 hover:shadow-[0_20px_50px_-25px_rgba(44,24,8,0.25)]"
               >
-                <div className="absolute right-4 top-4 text-[10rem] font-serif leading-none text-primary/6">
-                  •
-                </div>
-                <div className="relative space-y-4">
-                  <div className="flex items-start justify-between gap-4">
-                    <div className="space-y-3">
-                      <div className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-primary/10 text-primary">
-                        <Sparkles className="size-4" />
-                      </div>
-                      <h3 className="display-serif text-2xl font-semibold leading-tight text-foreground group-hover:text-primary transition-colors">
-                        {category.title}
-                      </h3>
-                    </div>
-                  </div>
-                  <p className="text-sm leading-6 text-foreground/68 sm:text-base">
-                    {category.description}
-                  </p>
-                  <div className="inline-flex items-center gap-2 text-sm font-medium text-primary">
-                    Message this topic
-                    <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
-                  </div>
-                </div>
+                <h3 className="text-lg font-semibold leading-tight text-foreground group-hover:text-accent transition-colors mb-2">
+                  {category.title}
+                </h3>
+                <p className="text-sm leading-6 text-foreground/70">
+                  {category.description}
+                </p>
               </WhatsAppLink>
             ))}
           </div>
-        </div>
 
-        <div className="mt-8 flex flex-col items-start justify-between gap-4 rounded-[1.8rem] border border-border/70 bg-background/80 px-6 py-6 sm:flex-row sm:items-center">
-          <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-muted-foreground">
-              Not sure where to begin?
+          <div className="text-center flex flex-col items-center gap-4 fade-up-delay-2">
+            <p className="text-sm text-foreground/60">
+              Not sure which one fits?
             </p>
-            <p className="mt-2 text-foreground/70">
-              Choose the closest topic and I&apos;ll help you narrow it down.
-            </p>
+            <WhatsAppLink
+              message="Hi, I am not sure where to start, but I would like to talk."
+              className="h-12 px-6 text-sm font-semibold"
+            >
+              Just say hi
+            </WhatsAppLink>
           </div>
-          <WhatsAppLink
-            message="Hi, I am not sure where to start, but I would like to talk."
-            className="h-12 px-6 text-base font-semibold"
-          >
-            Just say hi
-          </WhatsAppLink>
         </div>
       </div>
     </section>
