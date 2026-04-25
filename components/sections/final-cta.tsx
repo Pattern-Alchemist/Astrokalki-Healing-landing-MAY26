@@ -15,20 +15,48 @@ export function FinalCTASection() {
     contactMethod: 'whatsapp',
   })
   const [isSubmitted, setIsSubmitted] = useState(false)
+  const [isLoading, setIsLoading] = useState(false)
+  const [error, setError] = useState('')
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     const { name, value } = e.target
     setFormData(prev => ({ ...prev, [name]: value }))
+    setError('')
   }
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    console.log('Form submitted:', formData)
-    setIsSubmitted(true)
-    setTimeout(() => {
-      setIsSubmitted(false)
+    setIsLoading(true)
+    setError('')
+
+    try {
+      const response = await fetch('/api/send-inquiry', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData),
+      })
+
+      const data = await response.json()
+
+      if (!response.ok) {
+        setError(data.error || 'Failed to send message. Please try again.')
+        setIsLoading(false)
+        return
+      }
+
+      setIsSubmitted(true)
       setFormData({ name: '', phone: '', topic: '', contactMethod: 'whatsapp' })
-    }, 3000)
+      setTimeout(() => {
+        setIsSubmitted(false)
+      }, 4000)
+    } catch (err) {
+      setError('An error occurred. Please try again.')
+      console.error('Form submission error:', err)
+    } finally {
+      setIsLoading(false)
+    }
   }
 
   if (isSubmitted) {
@@ -100,6 +128,12 @@ export function FinalCTASection() {
             <form onSubmit={handleSubmit} className="space-y-5 rounded-[2rem] border border-border/50 bg-card/40 p-7 sm:p-8">
               <h3 className="text-lg font-semibold text-foreground">Send a message</h3>
               
+              {error && (
+                <div className="rounded-lg border border-red-200 bg-red-50 p-4 text-sm text-red-700">
+                  {error}
+                </div>
+              )}
+              
               <div className="space-y-2">
                 <label className="block text-sm font-medium text-foreground">Name</label>
                 <Input
@@ -155,9 +189,10 @@ export function FinalCTASection() {
 
               <Button
                 type="submit"
+                disabled={isLoading}
                 className="h-12 w-full text-base font-semibold"
               >
-                Send your message
+                {isLoading ? 'Sending...' : 'Send your message'}
               </Button>
 
               <p className="flex items-center justify-center gap-2 pt-2 text-center text-xs text-foreground/50">
